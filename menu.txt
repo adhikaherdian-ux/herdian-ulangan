@@ -1,3 +1,6 @@
+
 menu fastfood
 menu makanan lengkap
 sistem checkout cepat
+promo diskon besar
+
